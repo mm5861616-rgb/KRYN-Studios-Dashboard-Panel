@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KRYN Studios Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <img src="assets/logo.png" alt="KRYN Logo" class="brand">
+      <h1>KRYN Studios Dashboard</h1>
+      <p class="subtitle">Made by KRYN - Projektinhaber</p>
+    </header>
+
+    <main>
+      <section class="team">
+        <h2>Entwickler Team</h2>
+        <div class="profiles" id="profiles"></div>
+      </section>
+
+      <section class="experience">
+        <h2>Roblox Experience Übersicht</h2>
+        <div class="cards">
+          <div class="card" id="laser-arena">
+            <img src="assets/laser_arena.png" alt="Laser Arena" class="card-img">
+            <div class="card-body">
+              <h3>Laser Arena (Beta)</h3>
+              <p>Release: 08.08.2026 (Beta)</p>
+              <p>Erstellt von: KRYN Studios</p>
+              <button class="btn view-release" data-id="laser-arena">Mehr Infos</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="join">
+        <h2>Du willst auch dabei sein?</h2>
+        <p>Entwickler Team / Community Hub:</p>
+        <a class="btn discord" href="https://discord.gg/NvC2gwzZAu" target="_blank" rel="noopener">Discord beitreten</a>
+      </section>
+    </main>
+
+    <footer>
+      <small>KRYN Studios Dashboard made by KRYN - Projektinhaber</small>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="cursor"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
